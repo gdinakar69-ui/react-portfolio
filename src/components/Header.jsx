@@ -1,6 +1,6 @@
 function Header() {
     return (
-        <header>
+        <header className="header">
             <h2>Dinakar</h2>
 
             <nav>
